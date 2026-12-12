@@ -1,10 +1,10 @@
 {
-  "name": "Ratio de série",
-  "short_name": "Ratio de série",
+  "name": "FABRICPLUS | S\u00e9ries",
+  "short_name": "FABRICPLUS",
   "start_url": "./",
   "display": "standalone",
-  "background_color": "#0b1220",
-  "theme_color": "#0b1220",
+  "background_color": "#edf4f5",
+  "theme_color": "#09596b",
   "icons": [
     {
       "src": "icon-192.png",
