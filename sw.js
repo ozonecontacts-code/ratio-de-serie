@@ -1,4 +1,4 @@
-const CACHE = 'ratio-de-serie-v30';
+const CACHE = 'ratio-de-serie-v31';
 const HOME = new URL('./index.html', self.registration.scope).href;
 self.addEventListener('install', e => e.waitUntil((async()=>{const c=await caches.open(CACHE); await c.add(new Request(HOME,{cache:'reload'})); await self.skipWaiting();})()));
 self.addEventListener('activate', e => e.waitUntil((async()=>{for(const k of await caches.keys()) if(k.startsWith('ratio-de-serie-')&&k!==CACHE) await caches.delete(k); await self.clients.claim();})()));
